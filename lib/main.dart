@@ -33,7 +33,7 @@ class MyApp extends StatelessWidget {
         colorScheme: .fromSeed(seedColor: Colors.indigoAccent),
       ),
       // home: const MyHomePage(title: 'Flutter Demo Home Page'),
-      home: WebViewScreen(Set<Key?>()),
+      home: WebViewScreen(<Key?>{}),
     );
   }
 }
